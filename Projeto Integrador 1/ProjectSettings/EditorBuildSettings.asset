@@ -12,6 +12,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Partida.unity
     guid: f1825f7450205a04f8f41417eabf4ac6
   m_configObjects:
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: aa2dbd3396a20a5469e0d42c26fce364, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: fdbf0c7a01e2e8a49853a8389330ef17, type: 2}
     com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 6daabccd025076747ae5794fa0a06e8f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
